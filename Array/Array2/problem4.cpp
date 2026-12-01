@@ -6,7 +6,7 @@ using namespace std ;
 
 
 
-int main () {
+int main () { 
 
 
     vector<int >arr{10,20,40,60,70};

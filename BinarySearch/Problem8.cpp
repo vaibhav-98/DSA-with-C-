@@ -36,7 +36,7 @@ int main () {
 
     cout<<"Index of ans is :"<<ans<<endl;
    
-   return 0;
+   return 0; 
 
 }
 

@@ -1,4 +1,4 @@
-//========================intersection of 2 array ==================================//
+//======================== intersection of 2 array ==================================//
 
 #include<iostream>
 #include<vector>

@@ -1,4 +1,4 @@
-//**************************************Find the Duplicate No. in An Array*******************************//
+//************************************** Find the Duplicate No. in An Array *******************************//
 
 #include<iostream> 
 using namespace std ;

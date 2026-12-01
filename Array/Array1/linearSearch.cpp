@@ -1,9 +1,9 @@
 #include<iostream>
 using namespace std ;
 
-bool find(int arr[], int size, int key) {
+bool find(int arr[], int size, int key) { 
 
-    for (int i =0 ; i< size ; i++){
+    for (int i =0 ; i<= size ; i++){
         if (arr[i]==key ){
              return true;
         }
@@ -11,12 +11,11 @@ bool find(int arr[], int size, int key) {
     return false ; 
 }
 
-
 int main () {
 
     int arr [] = {1,4,2,5,8,3,6,9};
     int size = 8 ;
-    int key = 11;
+    int key = 0;
 
     
      if(find (arr,size , key))  {
@@ -25,10 +24,7 @@ int main () {
      }
      else {
         cout << "Not found"<< endl;
-     }
-
-    
-
+    }
 
 }
 

@@ -1,4 +1,4 @@
-//==========find unique element=========================//
+//========== find unique element =========================//
 //arr-{1,2,4,1,3,2,5,4,6,5,6}// 3is unique============  //
 
 
@@ -17,10 +17,6 @@ int findUnique(vector<int>arr){
  return ans;
 
 }
-
-
-
-
 
 int main () {
 
