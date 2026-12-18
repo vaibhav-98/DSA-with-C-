@@ -3,7 +3,7 @@
 #include<limits.h>
 using namespace std;
 
- bool checkShorted(vector<int> arr,int n,int i) {
+ bool checkShorted(vector<int> &arr,int& n,int i) {
     if(i == n-1) {
         return true;
     }
